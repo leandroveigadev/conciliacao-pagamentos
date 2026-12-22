@@ -10,11 +10,9 @@ registro correspondente.
 
 ## Por que Rust
 
-Estou construindo este projeto em Rust por dois motivos: quero aprender a
-linguagem em um problema real e acho que ela combina com o assunto. Em
-conciliação, um erro de tipo ou de arredondamento vira dinheiro errado, e o
-compilador e o sistema de tipos de Rust me ajudam a evitar esse tipo de falha
-antes de rodar.
+Escolhi Rust pela segurança de tipos e pelo controle de erros. Em conciliação,
+um erro de tipo ou de arredondamento vira dinheiro errado, e o compilador me
+ajuda a evitar esse tipo de falha antes de executar o código.
 
 ## Estado atual
 
